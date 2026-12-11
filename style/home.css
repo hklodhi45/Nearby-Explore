@@ -24,7 +24,7 @@ body{
 .logo-container{
   width: 64vh;
   height: 36vh;
-  background-image: url("/Images/Logo.png");
+  background-image: url("./Images/Logo.png");
   background-size: cover;
 }
 
